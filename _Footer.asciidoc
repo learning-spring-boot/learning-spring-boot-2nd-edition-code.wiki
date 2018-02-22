@@ -1,1 +1,1 @@
-image:http://greglturnquist.com/wp-content/uploads/2016/11/learning-spring-boot-2nd-ed-243x300.jpg[50, 25]  https://www.packtpub.com/application-development/learning-spring-boot-20-second-edition[Order your copy now!] 
+image:http://greglturnquist.com/wp-content/uploads/2016/11/learning-spring-boot-2nd-ed-243x300.jpg[50, 25]  https://www.packtpub.com/application-development/learning-spring-boot-20-second-edition[Order your copy now!] Also signup for the http://greglturnquist.com/books/learning-spring-boot/[_Learning Spring Boot_ newsletter] and get a FREE E-BOOK.
