@@ -83,3 +83,17 @@ User.withDefaultPasswordEncoder() // <1>
 <2> Fluent API to set username
 <3> Fluent API to set password
 <4> Fluent API to set list of `GrantedAuthority` using an array of string-based roles (replacing the need for `AuthorityUtils.createAuthorityList(...)`).
++
+* Thymeleaf still doesn't have built in support for Spring Security 5's Reactive support. However, the location of security context details seems to have moved.
+
+[source,java]
+----
+public boolean expr(String accessExpression) {
+	Map<String, Object> sessionVars = (Map<String, Object>) this.context.getVariable("session"); // <1>
+	SecurityContext securityContext = (SecurityContext) sessionVars.get("SPRING_SECURITY_CONTEXT"); // <2>
+	Authentication authentication = securityContext.getAuthentication(); // <3>
+        ....
+----
+<1> Look in the current Thymeleaf WebFlux context for the `session` variable. This will retrieve the map of variables stored in the HTTP session.
+<2> Inside the HTTP session, look up the `SPRING_SECURITY_CONTEXT` variable, which contains current security context details.
+<3> From the `SecurityContext`, extract the `Authentication` object.
