@@ -8,8 +8,8 @@ The code base was initial published against Spring Boot 2.0.0.M5. It was upgrade
 
 ==== Corresponding Spring portfolio upgrades
 
-* Spring Cloud - Finchley M6
-* Spring Cloud Stream - Elmhurt M4
+* Spring Cloud - Finchley.M6
+* Spring Cloud Stream - Elmhurt.M4
 
 ==== Key build changes
 
