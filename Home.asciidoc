@@ -17,5 +17,5 @@ The code base was initial published against Spring Boot 2.0.0.M5. It was upgrade
 
 ==== Code changes
 
-In _Chapter 10, Take Your App To Production with Spring Boot_, Spring Cloud Gateway is introduced. As a lingering side effect of Spring Session being lazy in saving session updates, I wrote a custom Spring Cloud Gateway filter to force the current `WebSession` (holder of security context details) before making a remote call (where these security context details MUST exist). Since publication, that bit of code was https://github.com/spring-cloud/spring-cloud-gateway/commit/2f23bc3aac266853cb097d075bcc35a008c1b7e8[added to Spring Cloud Gateway], making it unnecessary in the book.
+In _Chapter 10, Take Your App To Production with Spring Boot_, Spring Cloud Gateway is introduced. As a lingering side effect of Spring Session being lazy in saving session updates, I wrote a custom Spring Cloud Gateway filter to force the current `WebSession` (holder of security context) to get saved to MongoDB before making a remote call. The recipient of the remote call uses the SESSION id to then fetch these security context. Since publication, that bit of code was https://github.com/spring-cloud/spring-cloud-gateway/commit/2f23bc3aac266853cb097d075bcc35a008c1b7e8[added to Spring Cloud Gateway], making it unnecessary in the book.
 
