@@ -13,7 +13,7 @@ The code base was initial published against Spring Boot 2.0.0.M5. It was upgrade
 
 ==== Key build changes
 
-* `spring-boot-starter-security-reactive` -> `spring-boot-starter-security`
+* `org.springframework.boot:spring-boot-starter-security-reactive` -> `org.springframework.boot:spring-boot-starter-security`
 
 ==== Code changes
 
