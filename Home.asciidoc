@@ -6,7 +6,7 @@ Here is the place where detailed notes are kept to help you get from the book (b
 
 The code base was initial published against Spring Boot 2.0.0.M5. It was upgraded to https://github.com/learning-spring-boot/learning-spring-boot-2nd-edition-code/commit/320e4966f008d83e5a610813173a2aa5d47d06f5[2.0.0.RC1]. For the changes to make to your own applications, check out the following sections.
 
-==== The other parts of the Spring portfolio to match Spring Boot 2.0.0.RC1
+==== Corresponding Spring portfolio upgrades
 
 * Spring Cloud - Finchley M6
 * Spring Cloud Stream - Elmhurt M4
