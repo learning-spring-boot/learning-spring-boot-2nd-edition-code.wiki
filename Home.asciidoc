@@ -42,8 +42,31 @@ public class SecurityConfiguration {
 	}
 }
 ----
-<1> You can now specify that all security details are stored in the HTTP session using `httpBasic().securityContextRepository(new WebSessionServerSecurityContextRepository())`. 
+<1> You can now specify that all security details are stored in the HTTP session using `httpBasic().securityContextRepository(new WebSessionServerSecurityContextRepository())`. This also creates new session, replacing the `security.session=always` attribute.
 <2> CSRF, which wasn't operational at the time of writing, now is, and is on by default. So for now, it's disabled explicitly via `csrf().disable()`.
++
+* The backend microservice security policies are configured like this:
++
+[source,java]
+----
+@EnableWebFluxSecurity
+@EnableReactiveMethodSecurity
+public class SecurityConfiguration {
+
+	@Bean
+	SecurityWebFilterChain springWebFilterChain(ServerHttpSecurity http) {
+		return http
+			.securityContextRepository(new WebSessionServerSecurityContextRepository()) // <1>
+			.authorizeExchange()
+				.anyExchange().authenticated()
+				.and()
+			.csrf().disable() // <2>
+			.build();
+	}
+}
+----
+<1> Setting the `securityContextRepository` at the top configures is to *read* from the `WebSession`, which is fetched from Spring Session MongoDB. This constrains the services to not *create* a new session, replacing the `security.session=never` attribute.
+<2> This disabled CSRF on the backend, since we're not using in the book.
 +
 * `SpringDataUserDetailsRepository`, which used to implement `UserDetailsRepository` now implements `ReactiveUserDetailsService`.
 * Spring Security now supports multiple password encoders/decoders. Passwords themselves are able to carry a tag (like `{sha1}aj320gjr` to signal the password was encoded using SHA-1. Faux users are now created like this:
