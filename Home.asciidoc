@@ -9,11 +9,11 @@ We broke new ground by releasing https://www.amazon.com/Learning-Spring-Boot-2-0
 
 You get to dig into building a reactive web app using reactive data access, state of the art developer tools, multiple testing strategies, asynchronous AMQP messaging, distributed microservices, WebSockets, and security. And then you get to deploy it to the cloud.
 
-Here is the place where detailed notes are kept to help you get from the book (based on Spring Boot 2.0.0.M5) to the current state of things (Spring Boot 2.0.0.RC1).
+If you STAR and WATCH this github repository, you can be alerted to changes in the code and this wiki page the moment they happen.
 
-=== Update to Spring Boot 2.0.0.RC1
+=== Upgrade to Spring Boot 2.0.0.RC1
 
-The code base was initial published against Spring Boot 2.0.0.M5. It was upgraded to https://github.com/learning-spring-boot/learning-spring-boot-2nd-edition-code/commit/320e4966f008d83e5a610813173a2aa5d47d06f5[2.0.0.RC1]. For the changes to make to your own applications, check out the following sections.
+The code base was initial published against *Spring Boot 2.0.0.M5*. It was upgraded to https://github.com/learning-spring-boot/learning-spring-boot-2nd-edition-code/commit/320e4966f008d83e5a610813173a2aa5d47d06f5[2.0.0.RC1] in February 2018. For the changes to make to your own applications, check out the following sections.
 
 ==== Corresponding Spring portfolio upgrades
 
