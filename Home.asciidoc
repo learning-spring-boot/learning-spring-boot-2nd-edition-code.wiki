@@ -2,4 +2,20 @@
 
 Here is the place where detailed notes are kept to help you get from the book (based on Spring Boot 2.0.0.M5) to the current state of things (Spring Boot 2.0.0.RC1).
 
+=== Update to Spring Boot 2.0.0.RC1
+
+The code base was initial published against Spring Boot 2.0.0.M5. It was upgraded to https://github.com/learning-spring-boot/learning-spring-boot-2nd-edition-code/commit/320e4966f008d83e5a610813173a2aa5d47d06f5[2.0.0.RC1]. For the changes to make to your own applications, check out the following sections.
+
+==== The other parts of the Spring portfolio to match Spring Boot 2.0.0.RC1
+
+* Spring Cloud - Finchley M6
+* Spring Cloud Stream - Elmhurt M4
+
+==== Key build changes
+
+* `spring-boot-starter-security-reactive` -> `spring-boot-starter-security`
+
+==== Code changes
+
+In _Chapter 10, Take Your App To Production with Spring Boot_, Spring Cloud Gateway is introduced. As a lingering side effect of Spring Session being lazy in saving session updates, I wrote a custom Spring Cloud Gateway filter to force the current `WebSession` (holder of security context details) before making a remote call (where these security context details MUST exist). Since publication, that bit of code was https://github.com/spring-cloud/spring-cloud-gateway/commit/2f23bc3aac266853cb097d075bcc35a008c1b7e8[added to Spring Cloud Gateway], making it unnecessary in the book.
 
