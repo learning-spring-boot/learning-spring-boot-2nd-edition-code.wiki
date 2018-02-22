@@ -99,3 +99,6 @@ public boolean expr(String accessExpression) {
 <3> From the `SecurityContext`, extract the `Authentication` object.
 +
 * Spring Framework slightly altered one API to yield a `FileUrlResource` instead of a bare `UrlResource`. This is indicative of a URL-based resource that is located on the local file system.
+* A couple sections of the manuscript's code depended upon Spring WebFlux being brought in transitively through Spring Cloud Stream. This changed so `org.springframework.boot:spring-boot-starter-webflux` has been added explicitly in a couple places.
+
+With Spring Security having the biggest API changes, this has all been tested out, verifying Learning Spring Boot works perfectly with Spring Boot 2.0.0.RC1.
