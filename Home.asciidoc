@@ -18,9 +18,9 @@ The code base was initial published against Spring Boot 2.0.0.M5. It was upgrade
 ==== Code changes
 
 * In _Chapter 10, Take Your App To Production with Spring Boot_, Spring Cloud Gateway is introduced. As a lingering side effect of Spring Session being lazy in saving session updates, I wrote a custom Spring Cloud Gateway filter to force the current `WebSession` (holder of security context) to get saved to MongoDB before making a remote call. The recipient of the remote call uses the SESSION id to then fetch these security context. Since publication, that bit of code was https://github.com/spring-cloud/spring-cloud-gateway/commit/2f23bc3aac266853cb097d075bcc35a008c1b7e8[added to Spring Cloud Gateway], making it unnecessary in the book.
-
++
 * `HttpSecurity` is renamed as `ServerHttpSecurity`.
-
++
 * The frontend microservice's security policy is changed to:
 +
 [source,java]
@@ -44,5 +44,19 @@ public class SecurityConfiguration {
 ----
 <1> You can now specify that all security details are stored in the HTTP session using `httpBasic().securityContextRepository(new WebSessionServerSecurityContextRepository())`. 
 <2> CSRF, which wasn't operational at the time of writing, now is, and is on by default. So for now, it's disabled explicitly via `csrf().disable()`.
-
-
++
+* `SpringDataUserDetailsRepository`, which used to implement `UserDetailsRepository` now implements `ReactiveUserDetailsService`.
+* Spring Security now supports multiple password encoders/decoders. Passwords themselves are able to carry a tag (like `{sha1}aj320gjr` to signal the password was encoded using SHA-1. Faux users are now created like this:
++
+[source,java]
+----
+User.withDefaultPasswordEncoder() // <1>
+    .username(user.getUsername()) // <2>
+    .password(user.getPassword()) // <3>
+    .authorities(user.getRoles()) // <4>
+    .build()
+----
+<1> Creates a `DelegatingPasswordEncoder`, which in turn can support a multitude of encoders, including a `NoOpPasswordEncoder` that doesn't encrypt the password at all.
+<2> Fluent API to set username
+<3> Fluent API to set password
+<4> Fluent API to set list of `GrantedAuthority` using an array of string-based roles (replacing the need for `AuthorityUtils.createAuthorityList(...)`).
