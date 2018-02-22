@@ -1,6 +1,8 @@
 == Welcome to Learning Spring Boot 2nd Edition's wiki!
 
-We broke new ground by releasing _Learning Spring Boot 2.0 2nd Edition_ on November 3rd, 2017. This was the first book to hit the market that:
+image:http://greglturnquist.com/wp-content/uploads/2016/11/learning-spring-boot-2nd-ed.jpg[150,75,role="right"]
+
+We broke new ground by releasing https://www.amazon.com/Learning-Spring-Boot-2-0-microservices-ebook/dp/B01LPRN0Z8/ref=sr_1_1?ie=UTF8&qid=1519304500&sr=8-1&keywords=greg+l+turnquist[_Learning Spring Boot 2.0 2nd Edition_] on November 3rd, 2017. This was the first book to hit the market that:
 
 * Uses http://projects.spring.io/spring-boot/[Spring Boot 2.0] + http://projects.spring.io/spring-framework/[Spring Framework 5.0] + http://projects.spring.io/spring-cloud/[Spring Cloud Finchley].
 * Leverages the state of the art reactive streams implementation of http://projectreactor.io[Project Reactor] from beginning to end.
