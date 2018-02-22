@@ -1,0 +1,5 @@
+== Welcome to Learning Spring Boot 2nd Edition's wiki!
+
+Here is the place where detailed notes are kept to help you get from the book (based on Spring Boot 2.0.0.M5) to the current state of things (Spring Boot 2.0.0.RC1).
+
+
