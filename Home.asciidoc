@@ -1,5 +1,14 @@
 == Welcome to Learning Spring Boot 2nd Edition's wiki!
 
+We broke new ground by releasing _Learning Spring Boot 2.0 2nd Edition_ on November 3rd, 2017. This was the first book to hit the market that:
+
+* Uses http://projects.spring.io/spring-boot/[Spring Boot 2.0] + http://projects.spring.io/spring-framework/[Spring Framework 5.0] + http://projects.spring.io/spring-cloud/[Spring Cloud Finchley].
+* Leverages the state of the art reactive streams implementation of http://projectreactor.io[Project Reactor] from beginning to end.
+* Gets you from zero to hero within minutes of reading the first chapter.
+* Spends the rest of the book building an operational, https://pivotal.io/cloud-native[cloud-native] social media platform.
+
+You get to dig into building a reactive web app using reactive data access, state of the art developer tools, multiple testing strategies, asynchronous AMQP messaging, distributed microservices, WebSockets, and security. And then you get to deploy it to the cloud.
+
 Here is the place where detailed notes are kept to help you get from the book (based on Spring Boot 2.0.0.M5) to the current state of things (Spring Boot 2.0.0.RC1).
 
 === Update to Spring Boot 2.0.0.RC1
