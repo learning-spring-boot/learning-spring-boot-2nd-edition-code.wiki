@@ -97,3 +97,5 @@ public boolean expr(String accessExpression) {
 <1> Look in the current Thymeleaf WebFlux context for the `session` variable. This will retrieve the map of variables stored in the HTTP session.
 <2> Inside the HTTP session, look up the `SPRING_SECURITY_CONTEXT` variable, which contains current security context details.
 <3> From the `SecurityContext`, extract the `Authentication` object.
++
+* Spring Framework slightly altered one API to yield a `FileUrlResource` instead of a bare `UrlResource`. This is indicative of a URL-based resource that is located on the local file system.
