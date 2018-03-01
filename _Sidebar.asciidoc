@@ -1,9 +1,11 @@
 image:http://greglturnquist.com/wp-content/uploads/2016/11/learning-spring-boot-2nd-ed.jpg[150,75]
 
+=== Links:
+
 * https://www.amazon.com/Learning-Spring-Boot-2-0-microservices-ebook/dp/B01LPRN0Z8/ref=sr_1_1?ie=UTF8&qid=1519304500&sr=8-1&keywords=greg+l+turnquist[Get your copy now!]
 * Sign up for the http://greglturnquist.com/books/learning-spring-boot[Learning Spring Boot newsletter] and get a FREE E-BOOK.
 
-=== Sections
+=== Upgrades:
 
 * https://github.com/learning-spring-boot/learning-spring-boot-2nd-edition-code/wiki#upgrade-to-spring-boot-200rc2[Upgrade to 2.0.0.RC2]
 * https://github.com/learning-spring-boot/learning-spring-boot-2nd-edition-code/wiki#upgrade-to-spring-boot-200rc1[Upgrade to 2.0.0.RC1]
