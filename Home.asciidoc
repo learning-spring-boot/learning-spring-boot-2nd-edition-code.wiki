@@ -11,6 +11,42 @@ You get to dig into building a reactive web app using reactive data access, stat
 
 If you STAR and WATCH this github repository, you can be alerted to changes in the code and this wiki page the moment they happen.
 
+=== Upgrade to Spring Boot 2.0.0.RC2
+
+==== Corresponding Spring portfolio upgrades
+
+* Spring Cloud - Finchley.M7
+* Spring Cloud Stream - Elmhurt.RC1
+
+==== Key build changes
+
+None
+
+==== Code changes
+
+* Spring Boot 2.0.0.RC2 bumps things up to Spring Security 5.0.2.RELEASE. That combined with tweaks to Boot's security policies has caused CSRF (Cross Site Request Forgery) protected to enabled by default. CSRF is already disabled between the microservices. But the fact that Eureka is secured triggers breakage. The solution requires plugging in an alternative security policy in Eureka.
++
+[source,java]
+----
+@Configuration
+protected static class SecurityPolicy extends WebSecurityConfigurerAdapter {
+
+	@Override
+	protected void configure(HttpSecurity http) throws Exception {
+		http
+			.authorizeRequests()
+				.anyRequest().authenticated()
+				.and()
+			.httpBasic()
+				.and()
+			.csrf().disable();
+	}
+}
+----
++
+This class, tucked inside of `LearningSpringBootEurekaServerApplication` replaces the default security policy provided by Spring Boot, declaring that all authenticated users are also authorized, that HTTP BASIC is enabled, and that CSRF is disabled.
+* There were some bugs found in Chapter 10 that shouldn't have been there. Stuff that was fixed in Chapter 9's code but never copied over to Chapter 10 (nothing in print) caused stuff to break. That was fixed and verified to work correctly.
+
 === Upgrade to Spring Boot 2.0.0.RC1
 
 The code base was initial published against *Spring Boot 2.0.0.M5*. It was upgraded to https://github.com/learning-spring-boot/learning-spring-boot-2nd-edition-code/commit/320e4966f008d83e5a610813173a2aa5d47d06f5[2.0.0.RC1] in February 2018. For the changes to make to your own applications, check out the following sections.
