@@ -13,6 +13,8 @@ If you STAR and WATCH this github repository, you can be alerted to changes in t
 
 === Upgrade to Spring Boot 2.0.0.RC2
 
+This book's code was upgraded to https://github.com/learning-spring-boot/learning-spring-boot-2nd-edition-code/commit/0abd3e84fe874d07a3c299c78aab7b5d8bebc936[2.0.0.RC2] on February 28th, 2018, just seven days are upgrading to RC1. For the changes to make to your own applications, check out the following sections.
+
 ==== Corresponding Spring portfolio upgrades
 
 * Spring Cloud - Finchley.M7
@@ -49,7 +51,7 @@ This class, tucked inside of `LearningSpringBootEurekaServerApplication` replace
 
 === Upgrade to Spring Boot 2.0.0.RC1
 
-The code base was initial published against *Spring Boot 2.0.0.M5*. It was upgraded to https://github.com/learning-spring-boot/learning-spring-boot-2nd-edition-code/commit/320e4966f008d83e5a610813173a2aa5d47d06f5[2.0.0.RC1] in February 2018. For the changes to make to your own applications, check out the following sections.
+The code base was initial published against *Spring Boot 2.0.0.M5*. It was upgraded to https://github.com/learning-spring-boot/learning-spring-boot-2nd-edition-code/commit/320e4966f008d83e5a610813173a2aa5d47d06f5[2.0.0.RC1] on February 21st, 2018. For the changes to make to your own applications, check out the following sections.
 
 ==== Corresponding Spring portfolio upgrades
 
