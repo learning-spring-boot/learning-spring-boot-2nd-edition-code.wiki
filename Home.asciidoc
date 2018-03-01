@@ -10,6 +10,7 @@ We broke new ground by releasing https://www.amazon.com/Learning-Spring-Boot-2-0
 You get to dig into building a reactive web app using reactive data access, state of the art developer tools, multiple testing strategies, asynchronous AMQP messaging, distributed microservices, WebSockets, and security. And then you get to deploy it to the cloud.
 
 If you STAR and WATCH this github repository, you can be alerted to changes in the code and this wiki page the moment they happen.
+
 '''
 === Upgrade to Spring Boot 2.0.0.RC2
 
