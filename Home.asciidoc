@@ -12,6 +12,24 @@ You get to dig into building a reactive web app using reactive data access, stat
 If you STAR and WATCH this github repository, you can be alerted to changes in the code and this wiki page the moment they happen.
 
 '''
+=== Upgrade to Spring Boot 2.0.0.RELEASE
+
+This book's code was upgraded to https://github.com/learning-spring-boot/learning-spring-boot-2nd-edition-code/commit/26fd37b474bf17d96a1f6f856c5b986c654bd523[2.0.0.RELEASE] on March 2nd, 2018, just two days are upgrading to RC2. For the changes to make to your own applications, check out the following sections.
+
+==== Corresponding Spring portfolio upgrades
+
+* Spring Cloud - Finchley.M8
+* Spring Cloud Stream - Elmhurt.RC2
+
+==== Key build changes
+
+None
+
+==== Code changes
+
+None
+
+'''
 === Upgrade to Spring Boot 2.0.0.RC2
 
 This book's code was upgraded to https://github.com/learning-spring-boot/learning-spring-boot-2nd-edition-code/commit/0abd3e84fe874d07a3c299c78aab7b5d8bebc936[2.0.0.RC2] on February 28th, 2018, just seven days are upgrading to RC1. For the changes to make to your own applications, check out the following sections.
