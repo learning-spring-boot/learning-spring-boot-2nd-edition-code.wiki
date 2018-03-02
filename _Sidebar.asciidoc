@@ -7,6 +7,7 @@ image:http://greglturnquist.com/wp-content/uploads/2016/11/learning-spring-boot-
 
 === Upgrades:
 
+* https://github.com/learning-spring-boot/learning-spring-boot-2nd-edition-code/wiki#upgrade-to-spring-boot-200release[Upgrade to 2.0.0.RELEASE]
 * https://github.com/learning-spring-boot/learning-spring-boot-2nd-edition-code/wiki#upgrade-to-spring-boot-200rc2[Upgrade to 2.0.0.RC2]
 * https://github.com/learning-spring-boot/learning-spring-boot-2nd-edition-code/wiki#upgrade-to-spring-boot-200rc1[Upgrade to 2.0.0.RC1]
 
